@@ -14,22 +14,5 @@ public class TheaterserviceApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(TheaterserviceApplication.class, args);
 	}
-	
-//	 @Bean
-//	    public RedisTemplate<String, Object> redisTemplate(
-//	            RedisConnectionFactory connectionFactory) {
-//
-//	        RedisTemplate<String, Object> template = new RedisTemplate<>();
-//
-//	        template.setConnectionFactory(connectionFactory);
-//
-//	        template.setKeySerializer(new StringRedisSerializer());
-//	        template.setValueSerializer(new GenericJackson2JsonRedisSerializer());
-//
-//	        template.setHashKeySerializer(new StringRedisSerializer());
-//	        template.setHashValueSerializer(new GenericJackson2JsonRedisSerializer());
-//
-//	        return template;
-//	    }
 
 }
